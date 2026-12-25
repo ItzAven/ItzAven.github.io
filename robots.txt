@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /SmukkTools/
+
+Sitemap: https://itzaven.github.io/SmukkTools/sitemap.xml
